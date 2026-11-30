@@ -14,12 +14,12 @@
  * }
  */
 class Solution {
-    List<Integer> res = new ArrayList<>();
+    List<Integer> list = new ArrayList<>();
     public List<Integer> inorderTraversal(TreeNode root) {
-        if(root==null) return res;
+        if(root==null) return list;
         inorderTraversal(root.left);
-        res.add(root.val);
+        list.add(root.val);
         inorderTraversal(root.right);
-        return res;
+        return list;
     }
 }
