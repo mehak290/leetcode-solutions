@@ -20,7 +20,5 @@ class Solution {
         boolean l = hasPathSum(root.left, targetSum - root.val);
         boolean r = hasPathSum(root.right, targetSum - root.val);
         return l || r;
-        
-
     }
 }
